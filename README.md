@@ -1,3 +1,5 @@
+https://chat-bot-tau-six.vercel.app/
+
 # 🤖 ChatWithBot – AI Chatbot (React + Gemini API)
 
 ChatWithBot is a modern AI chatbot web application built using React, Tailwind CSS, and the Gemini API.
